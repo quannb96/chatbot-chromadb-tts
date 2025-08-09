@@ -1,0 +1,52 @@
+# --- Python / Backend ---
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+/.mypy_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Chroma / dữ liệu sinh ra
+backend/data/chroma_db/
+backend/logs/
+backend/static/audios/*
+!backend/static/audios/.gitkeep
+backend/data/*.sqlite*
+backend/data/*.db
+
+# Môi trường & bí mật
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# --- Node / Frontend ---
+frontend/node_modules/
+frontend/.npm/
+frontend/.pnp/
+frontend/.pnp.js
+frontend/pnpm-lock.yaml
+frontend/yarn.lock
+frontend/package-lock.json
+frontend/.eslintcache
+frontend/.parcel-cache
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
